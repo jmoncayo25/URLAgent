@@ -1,0 +1,44 @@
+{
+  "editor.formatOnSave": true,
+  "[python]": {
+    "editor.defaultFormatter": "ms-python.black-formatter",
+    "editor.formatOnSave": true,
+    "editor.codeActionsOnSave": {
+      "source.organizeImports": "explicit"
+    }
+  },
+  // Análisis estático y sugerencias
+  "python.languageServer": "Pylance",
+  "python.analysis.typeCheckingMode": "basic",
+  "python.analysis.autoImportCompletions": true,
+  "python.analysis.useLibraryCodeForTypes": true,
+  "python.analysis.completeFunctionParens": true,
+  "python.autoComplete.addBrackets": true,
+  // Rutas personalizadas para autocompletado (vacías por ahora)
+  "python.autoComplete.extraPaths": [],
+  "python.analysis.extraPaths": [],
+  // Configuración de flake8 desde la extensión dedicada (requiere instalación del plugin)
+  "flake8.args": [
+    "--max-line-length=100"
+  ],
+  // isort (manténlo si tienes extensión instalada)
+  "isort.args": [
+    "--profile",
+    "black"
+  ],
+  // Sugerencias y autocompletado
+  "editor.quickSuggestions": {
+    "other": true,
+    "comments": false,
+    "strings": true
+  },
+  "editor.suggestOnTriggerCharacters": true,
+  // Testing
+  "python.testing.unittestEnabled": false,
+  "python.testing.pytestEnabled": true,
+  "python.testing.pytestArgs": [
+    "tests"
+  ],
+  // Otros
+  "gitdoc.enabled": false
+}
